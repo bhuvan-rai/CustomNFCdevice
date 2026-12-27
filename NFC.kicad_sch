@@ -1006,16 +1006,6 @@
 		(at 77.47 59.69)
 		(uuid "9ca0b8a3-6895-43a8-9c82-6a4a4ff31e0b")
 	)
-	(wire
-		(pts
-			(xy 105.41 63.5) (xy 109.22 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "007c6d3a-4e07-4630-a806-000314e434bf")
-	)
 	(polyline
 		(pts
 			(xy 71.12 36.83) (xy 71.12 40.64)
@@ -1048,13 +1038,23 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 59.69) (xy 105.41 63.5)
+			(xy 106.68 63.5) (xy 109.22 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2849763b-308e-4dac-9a71-d54eed52c7dd")
+		(uuid "225e92ca-e72c-46dd-afb3-e47a906198eb")
+	)
+	(wire
+		(pts
+			(xy 97.79 63.5) (xy 99.06 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29814f6b-fd87-45cb-9069-5dd23fdff1ff")
 	)
 	(polyline
 		(pts
@@ -1126,16 +1126,6 @@
 		)
 		(uuid "5defa397-0b3d-4fb6-ac08-b356f268eebd")
 	)
-	(wire
-		(pts
-			(xy 97.79 59.69) (xy 105.41 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "654a87f8-fe07-4160-a2b4-41d6b257c32a")
-	)
 	(polyline
 		(pts
 			(xy 71.12 40.64) (xy 71.12 97.79)
@@ -1205,6 +1195,16 @@
 			(type default)
 		)
 		(uuid "c6eff88f-77f6-4303-8ab6-f5027a6f9cd8")
+	)
+	(wire
+		(pts
+			(xy 97.79 59.69) (xy 97.79 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce80a77d-ed1f-4ad2-aaf5-9764e9bdec3c")
 	)
 	(wire
 		(pts
@@ -1415,6 +1415,85 @@
 			(project "NFC"
 				(path "/b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
 					(reference "AE1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 102.87 63.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6c55e5a6-36b2-45e7-a06e-b350b3657263")
+		(property "Reference" "R2"
+			(at 102.616 61.214 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0ohm"
+			(at 102.87 59.182 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+			(at 102.87 65.278 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 102.87 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cb42da28-8ab0-409b-8593-af6cc20f432f")
+		)
+		(pin "1"
+			(uuid "4d6b3d4a-11ab-4573-b1c6-54a65d3468bc")
+		)
+		(instances
+			(project "NFC"
+				(path "/b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
+					(reference "R2")
 					(unit 1)
 				)
 			)

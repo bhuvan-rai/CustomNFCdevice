@@ -23,12 +23,14 @@ back:
 The build contains :
 - 1 C1 SMD , 220nf
 - 1 LED	SMD
-- 1 Resistor SMD , 47ohm	
+- 2 Resistor SMD , 47ohm and 0ohm respectively 
+( big 0 ohm one for bridging , just to optimize the board to 1 Cu layer only , saves me money on bare pcb)
 - 1 NT3H2111W0FHKH NFC chip	
-( + antenna trace i added for it , not a component tho )
-Net cost as predicted by JLCPCB for the pcb + 4 components leads to ~ $16.93 for 2 pcbs 
 
-=> 1 pcb is equivalent to **$8.46** through jlcpcb 
+( + antenna trace i added for it , not a component tho )
+Net cost as predicted by JLCPCB for the pcb + 5 components leads to ~ $16.93 for 2 pcbs 
+
+=> 1 pcb is equivalent to ~**$8.46** through jlcpcb 
 
 ![bom proof image](./resources/BOMproof.png)
 
