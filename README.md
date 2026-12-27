@@ -21,7 +21,7 @@ back:
 
 ## BOM
 The build contains :
-- 1 C1 SMD , 220nf
+- 1 Capacitor SMD , 220nf
 - 1 LED	SMD
 - 2 Resistor SMD , 47ohm and 0ohm respectively 
 ( big 0 ohm one for bridging , just to optimize the board to 1 Cu layer only , saves me money on bare pcb)
